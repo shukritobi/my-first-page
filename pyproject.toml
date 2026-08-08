@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuk-claw"
+version = "0.1.0"
+description = "Local-first secure agent runtime with installable skills"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "shuk-claw contributors" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["shuk_claw*"]
